@@ -55,7 +55,7 @@
 
   $('copiarBtn').addEventListener('click', async () => {
     const aviso = $('copiarAviso');
-    const guion = 'GANCHO\nA CÁMARA: ' + (leer().replace(/\n/g, ' ') || '…') + '\n\nLLAMADA A LA ACCIÓN\n';
+    const guion = 'INT. MI CUARTO - NOCHE\n\nYO\n' + (leer().replace(/\n/g, ' ') || '…') + '\n';
     let copiado = false;
     try { await navigator.clipboard.writeText(guion); copiado = true; } catch (_) {}
     aviso.textContent = copiado ? 'Copiado. Abre Guionero y pégalo en la hoja: ' : 'Tu navegador no dejó copiar. Selecciona el diálogo, cópialo y pégalo en Guionero: ';
