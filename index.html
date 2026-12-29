@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Guionero: guiones para YouTube, gratis y en español</title>
-<meta name="description" content="El lugar para escribir tus videos: gancho, voz en off, B-roll, duración y teleprompter. Hecho para YouTubers, gratis y en español. En el teléfono y en la computadora.">
+<meta name="description" content="El lugar para escribir los guiones de tus videos, con duración, teleprompter y lista para el editor. Hecho para YouTubers, gratis y en español. En el teléfono y en la computadora.">
 <meta name="theme-color" content="#5233d1">
 <link rel="canonical" href="https://emmanuel12334.github.io/Guionero-Web/">
 <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="assets/icono-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fuentes/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilos.css?v=20261229b">
+<link rel="stylesheet" href="estilos.css?v=20261229c">
 </head>
 <body>
 <a class="salto" href="#contenido">Ir al contenido</a>
@@ -48,7 +48,8 @@
     <div class="prueba" data-sin-contar>
       <div class="hoja" id="hoja">
         <p class="ayuda" id="ayudaDialogo">Pruébalo aquí: cambia el diálogo por lo primero que dirías en tu video.</p>
-        <p class="l-escena">GANCHO</p>
+        <p class="l-escena">INT. MI CUARTO - NOCHE</p>
+        <p class="l-personaje">YO</p>
         <div class="l-dialogo editable" id="dialogo" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Tu diálogo" aria-describedby="ayudaDialogo" spellcheck="false">Hola, soy yo otra vez. Hoy les traigo algo que llevo semanas queriendo contar.</div>
         <div class="hoja-pie">
           <p class="duracion"><strong id="durTexto">0:06</strong> <span id="durPalabras">hablando, 14 palabras</span></p>
@@ -60,7 +61,7 @@
       <div class="telefono" aria-label="Así se ve en el teleprompter">
         <div class="tele">
           <div class="tele-ventana" id="teleVentana" aria-hidden="true">
-            <div class="tele-texto" id="teleTexto"><span class="tele-quien">GANCHO</span><span id="teleDialogo">Hola, soy yo otra vez. Hoy les traigo algo que llevo semanas queriendo contar.</span></div>
+            <div class="tele-texto" id="teleTexto"><span class="tele-quien">YO</span><span id="teleDialogo">Hola, soy yo otra vez. Hoy les traigo algo que llevo semanas queriendo contar.</span></div>
           </div>
           <div class="tele-barra">
             <button type="button" id="telePlay" aria-label="Pausar el teleprompter" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pausa" d="M7 5h4v14H7zM13 5h4v14h-4z"/><path class="i-play" d="M7 4.5v15l12-7.5z"/></svg></button>
@@ -75,11 +76,11 @@
     <h2>Esto ya te pasó.</h2>
     <ul>
       <li><p class="dolor">Escribiste dos guiones y al tercero te pidieron la tarjeta.</p><p class="alivio"><mark>Aquí escribes los que quieras.</mark> No hay un plan de pago esperándote.</p></li>
-      <li><p class="dolor">Abriste un programa de guiones y te habló como si fueras a rodar en Hollywood.</p><p class="alivio"><mark>Aquí hay gancho, voz en off y B-roll.</mark> Lo que de verdad usas.</p></li>
+      <li><p class="dolor">Abriste un programa de guiones y te habló como si fueras a rodar en Hollywood.</p><p class="alivio"><mark>Aquí el formato se pone solo.</mark> Tú escribes lo que vas a decir.</p></li>
       <li><p class="dolor">El guion en una app, el teleprompter en otra, los dibujos en una libreta.</p><p class="alivio"><mark>Todo vive en el mismo guion.</mark> Cambias una frase y cambia en todas partes.</p></li>
-      <li><p class="dolor">Grabaste media hora y te sirvieron cuatro minutos.</p><p class="alivio"><mark>Sabes cuánto dura cada parte</mark> antes de prender la cámara.</p></li>
+      <li><p class="dolor">Grabaste media hora y te sirvieron cuatro minutos.</p><p class="alivio"><mark>Sabes cuánto dura cada escena</mark> antes de prender la cámara.</p></li>
       <li><p class="dolor">Leíste tu guion y no sonabas a ti.</p><p class="alivio"><mark>Escribes como hablas.</mark> Guionero acomoda la hoja, no tus palabras.</p></li>
-      <li><p class="dolor">La hoja en blanco te ganó otra vez.</p><p class="alivio"><mark>Empiezas con las partes puestas</mark> y una pista en cada una: Short, tutorial o vlog.</p></li>
+      <li><p class="dolor">La hoja en blanco te ganó otra vez.</p><p class="alivio"><mark>Pegas tus notas</mark> y ya tienes por dónde empezar.</p></li>
     </ul>
   </section>
 
@@ -87,28 +88,29 @@
     <div class="texto">
       <h2>Por fin, un guion que habla de tu video.</h2>
       <p>Escribes con escenas, personajes y diálogos, como en los guiones de verdad. La hoja se acomoda sola y arriba ves cuánto dura lo que dices.</p>
-      <p>¿Prefieres ir por partes? Cambia a gancho, a cámara, voz en off y B-roll. Cada parte te muestra su tiempo, y el gancho lleva el suyo aparte, porque ahí se decide si se quedan.</p>
+      <p>Los nombres y las escenas que ya usaste te salen mientras escribes, y cada escena te dice su tiempo. Así ves cuál se está alargando antes de grabarla.</p>
     </div>
     <div class="telefonos">
       <div class="telefono"><img src="assets/app-clasico.webp" width="780" height="1328" loading="lazy" decoding="async" alt="Guion en formato clásico en el teléfono: una escena en la cocina con acción, personajes y diálogos"></div>
-      <div class="telefono"><img src="assets/app-telefono.webp?v=2" width="780" height="1328" loading="lazy" decoding="async" alt="Guion por partes en el teléfono, con el gancho, una toma de B-roll y botones para parte, a cámara, voz en off, B-roll y texto"></div>
+      <div class="telefono"><img src="assets/app-telefono.webp?v=3" width="780" height="1328" loading="lazy" decoding="async" alt="Guion de un video de YouTube en el teléfono, con escena, personaje, diálogo y una toma de B-roll"></div>
     </div>
   </section>
 
   <section class="pega" id="pega" data-capitulo="Pega">
     <div class="texto">
       <h2>Pega lo que ya tienes y cae en su lugar.</h2>
-      <p>¿Lo trabajaste con una IA o lo tienes regado en tus notas? Pégalo entero. Guionero reconoce el gancho, lo que dices, la voz en off y el B-roll, y le da a cada cosa su sitio.</p>
+      <p>¿Lo trabajaste con una IA o lo tienes regado en tus notas? Pégalo entero. Guionero reconoce las escenas, quién habla, lo que dice y lo que se ve, y le da a cada cosa su sitio.</p>
       <button type="button" class="boton boton-violeta" id="pegarBtn" aria-controls="papel">Ver cómo lo pegaste</button>
     </div>
     <div class="papel" id="papel" data-sin-contar>
-      <p class="p-parte"><i>**</i>Gancho<i>**</i></p>
-      <p class="p-crudo"><i>En cámara:</i></p>
+      <p class="p-parte"><i>**</i>INT. COCINA - DÍA<i>**</i></p>
+      <p class="p-ve">La licuadora tiembla.</p>
+      <p class="p-voz"><i>**</i>LEO<i>:**</i></p>
       <p class="p-dice">Esta licuadora me odia.</p>
-      <p class="p-ve">B-roll: la tapa sale volando</p>
-      <p class="p-voz">Voz en off<i>:</i></p>
+      <p class="p-ve"><i>*</i>La tapa sale volando.<i>*</i></p>
+      <p class="p-voz"><i>**</i>LEO<i>:**</i></p>
+      <p class="p-como">(resignado)</p>
       <p class="p-dice">Y por eso, amigos, se le pone la tapa.</p>
-      <p class="p-ve">Texto en pantalla: 3 horas limpiando</p>
     </div>
   </section>
 
@@ -126,7 +128,7 @@
   </section>
 
   <section class="graba" id="graba" data-capitulo="Graba">
-    <div class="telefono"><img src="assets/teleprompter.webp?v=2" width="780" height="1328" loading="lazy" decoding="async" alt="Teleprompter de Guionero en un teléfono, con el diálogo en letra grande y los controles de velocidad, tamaño y espejo"></div>
+    <div class="telefono"><img src="assets/teleprompter.webp?v=3" width="780" height="1328" loading="lazy" decoding="async" alt="Teleprompter de Guionero en un teléfono, con el diálogo en letra grande y los controles de velocidad, tamaño y espejo"></div>
     <div class="texto">
       <h2>Que no se te olvide lo mejor.</h2>
       <p>Esa frase que te salió perfecta a las dos de la mañana no se pierde cuando se prende la cámara. El teleprompter te la pasa en grande, a tu ritmo, y se salta lo que no se dice. Va incluido en el mismo guion, sin otra app ni otra cuenta.</p>
@@ -138,11 +140,11 @@
       <h2>Tu editor no tiene que adivinar.</h2>
       <p>Adiós a los audios de seis minutos explicando dónde va cada corte. Los B-roll, textos y efectos que escribiste salen en una lista, en orden y con la frase que viene después. Si editas tú, la vas marcando.</p>
     </div>
-    <div class="telefono"><img src="assets/lista-edicion.webp?v=2" width="780" height="1243" loading="lazy" decoding="async" alt="Lista de grabación y edición con las acciones del guion por escena y la primera marcada como hecha"></div>
+    <div class="telefono"><img src="assets/lista-edicion.webp?v=3" width="780" height="1351" loading="lazy" decoding="async" alt="Lista de grabación y edición con las acciones del guion por escena y la primera marcada como hecha"></div>
   </section>
 
   <section class="entrega" id="entrega" data-capitulo="Entrega">
-    <img src="assets/hoja-pdf.webp?v=2" width="1000" height="1294" loading="lazy" decoding="async" alt="Página de un guion exportado a PDF, en hoja blanca con letra de máquina, márgenes de guion y número de página">
+    <img src="assets/hoja-pdf.webp?v=3" width="1000" height="1294" loading="lazy" decoding="async" alt="Página de un guion exportado a PDF, en hoja blanca con letra de máquina, márgenes de guion y número de página">
     <div class="texto">
       <h2>Que te tomen en serio.</h2>
       <p>Aunque grabes con un celular y una lámpara. El PDF sale limpio, con la letra y los márgenes de un guion de verdad y sin marca de agua, para mandarlo a una marca, a tu equipo o a quien no creía en esto.</p>
@@ -156,8 +158,8 @@
       <p>Anótala en el teléfono y sigue en la computadora. Tus guiones están en tu cuenta y lo que escribes en un lado aparece en el otro en segundos. ¿Sin señal? Guionero abre igual. Escribes, se guarda en tu teléfono y se sube cuando vuelve el internet.</p>
     </div>
     <div class="pareja">
-      <img class="compu" src="assets/app-computadora.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Guionero en la computadora: el guion de un video en el centro y sus partes a la izquierda, cada una con su duración">
-      <div class="telefono"><img src="assets/app-telefono.webp" width="780" height="1328" loading="lazy" decoding="async" alt="El mismo guion abierto en un teléfono"></div>
+      <img class="compu" src="assets/app-computadora.webp?v=3" width="1600" height="1000" loading="lazy" decoding="async" alt="Guionero en la computadora: el guion de un video en el centro y sus escenas a la izquierda, cada una con su duración">
+      <div class="telefono"><img src="assets/app-telefono.webp?v=3" width="780" height="1328" loading="lazy" decoding="async" alt="El mismo guion abierto en un teléfono"></div>
     </div>
   </section>
 
@@ -210,6 +212,6 @@
   </div>
 </div>
 
-<script src="pagina.js?v=20261229b" defer></script>
+<script src="pagina.js?v=20261229c" defer></script>
 </body>
 </html>

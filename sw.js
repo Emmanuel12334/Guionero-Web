@@ -1,5 +1,5 @@
 // Siempre pide la versión nueva; la copia guardada solo se usa sin conexión.
-const CACHE = 'guionero-web-v5';
+const CACHE = 'guionero-web-v6';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', event => event.waitUntil(
   caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('guionero-web-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())
