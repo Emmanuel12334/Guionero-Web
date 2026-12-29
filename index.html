@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Guionero: escribe el guion de tu próximo video, gratis</title>
-<meta name="description" content="Editor de guiones gratis y en español para YouTubers y escritores. Pone el formato, calcula cuánto dura tu video y lo convierte en teleprompter. En el teléfono y en la computadora.">
+<title>Guionero: guiones para YouTube, gratis y en español</title>
+<meta name="description" content="El lugar para escribir tus videos: gancho, voz en off, B-roll, duración y teleprompter. Hecho para YouTubers, gratis y en español. En el teléfono y en la computadora.">
 <meta name="theme-color" content="#5233d1">
 <link rel="canonical" href="https://emmanuel12334.github.io/Guionero-Web/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_LA">
 <meta property="og:url" content="https://emmanuel12334.github.io/Guionero-Web/">
-<meta property="og:title" content="Guionero: escribe como hablas">
-<meta property="og:description" content="Editor de guiones gratis para YouTubers y escritores. Formato, duración y teleprompter en un solo lugar.">
-<meta property="og:image" content="https://emmanuel12334.github.io/Guionero-Web/assets/compartir.png">
+<meta property="og:title" content="Tu idea no debería pagar mensualidad">
+<meta property="og:description" content="Guionero: el lugar para escribir tus videos, hecho para YouTubers y gratis.">
+<meta property="og:image" content="https://emmanuel12334.github.io/Guionero-Web/assets/compartir.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,7 +20,7 @@
 <link rel="apple-touch-icon" href="assets/icono-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fuentes/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilos.css?v=20261229a">
+<link rel="stylesheet" href="estilos.css?v=20261229b">
 </head>
 <body>
 <a class="salto" href="#contenido">Ir al contenido</a>
@@ -37,8 +37,8 @@
 
   <section class="escribe" id="escribe" data-capitulo="Escribe">
     <div class="escribe-texto">
-      <h1>Escribe como hablas.</h1>
-      <p class="entrada">Guionero le pone formato de guion, te dice cuánto va a durar tu video y lo convierte en teleprompter para grabarlo. Es gratis.</p>
+      <h1>Tu idea no debería pagar mensualidad.</h1>
+      <p class="entrada">Guionero es el lugar para escribir tus videos. Hecho para quien graba en su cuarto, no para un estudio de cine. Y es gratis.</p>
       <div class="acciones">
         <a class="boton boton-claro boton-grande" href="https://emmanuel12334.github.io/Guionero-App/">Empezar a escribir</a>
         <span class="nota">Entras con tu cuenta de Google. Funciona en el navegador.</span>
@@ -48,8 +48,7 @@
     <div class="prueba" data-sin-contar>
       <div class="hoja" id="hoja">
         <p class="ayuda" id="ayudaDialogo">Pruébalo aquí: cambia el diálogo por lo primero que dirías en tu video.</p>
-        <p class="l-escena">INT. TU CUARTO - NOCHE</p>
-        <p class="l-personaje">TÚ</p>
+        <p class="l-escena">GANCHO</p>
         <div class="l-dialogo editable" id="dialogo" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Tu diálogo" aria-describedby="ayudaDialogo" spellcheck="false">Hola, soy yo otra vez. Hoy les traigo algo que llevo semanas queriendo contar.</div>
         <div class="hoja-pie">
           <p class="duracion"><strong id="durTexto">0:06</strong> <span id="durPalabras">hablando, 14 palabras</span></p>
@@ -61,7 +60,7 @@
       <div class="telefono" aria-label="Así se ve en el teleprompter">
         <div class="tele">
           <div class="tele-ventana" id="teleVentana" aria-hidden="true">
-            <div class="tele-texto" id="teleTexto"><span class="tele-quien">TÚ</span><span id="teleDialogo">Hola, soy yo otra vez. Hoy les traigo algo que llevo semanas queriendo contar.</span></div>
+            <div class="tele-texto" id="teleTexto"><span class="tele-quien">GANCHO</span><span id="teleDialogo">Hola, soy yo otra vez. Hoy les traigo algo que llevo semanas queriendo contar.</span></div>
           </div>
           <div class="tele-barra">
             <button type="button" id="telePlay" aria-label="Pausar el teleprompter" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pausa" d="M7 5h4v14H7zM13 5h4v14h-4z"/><path class="i-play" d="M7 4.5v15l12-7.5z"/></svg></button>
@@ -72,74 +71,114 @@
     </div>
   </section>
 
+  <section class="suena" id="suena" data-capitulo="¿Te suena?">
+    <h2>Esto ya te pasó.</h2>
+    <ul>
+      <li><p class="dolor">Escribiste dos guiones y al tercero te pidieron la tarjeta.</p><p class="alivio"><mark>Aquí escribes los que quieras.</mark> No hay un plan de pago esperándote.</p></li>
+      <li><p class="dolor">Abriste un programa de guiones y te habló como si fueras a rodar en Hollywood.</p><p class="alivio"><mark>Aquí hay gancho, voz en off y B-roll.</mark> Lo que de verdad usas.</p></li>
+      <li><p class="dolor">El guion en una app, el teleprompter en otra, los dibujos en una libreta.</p><p class="alivio"><mark>Todo vive en el mismo guion.</mark> Cambias una frase y cambia en todas partes.</p></li>
+      <li><p class="dolor">Grabaste media hora y te sirvieron cuatro minutos.</p><p class="alivio"><mark>Sabes cuánto dura cada parte</mark> antes de prender la cámara.</p></li>
+      <li><p class="dolor">Leíste tu guion y no sonabas a ti.</p><p class="alivio"><mark>Escribes como hablas.</mark> Guionero acomoda la hoja, no tus palabras.</p></li>
+      <li><p class="dolor">La hoja en blanco te ganó otra vez.</p><p class="alivio"><mark>Empiezas con las partes puestas</mark> y una pista en cada una: Short, tutorial o vlog.</p></li>
+    </ul>
+  </section>
+
+  <section class="idioma" id="idioma" data-capitulo="Tu guion">
+    <div class="texto">
+      <h2>Por fin, un guion que habla de tu video.</h2>
+      <p>Dices si vas a cámara, en voz en off o si ahí va un B-roll, y la hoja se arma sola. Cada parte te muestra su tiempo, y el gancho lleva el suyo aparte, porque ahí se decide si se quedan.</p>
+      <p>¿Escribes cortos, sketches o cine? Elige el guion clásico, con escenas y personajes.</p>
+    </div>
+    <div class="telefonos">
+      <div class="telefono"><img src="assets/app-inicio.webp?v=2" width="780" height="1328" loading="lazy" decoding="async" alt="Hoja nueva en Guionero que pregunta qué vas a escribir: video de YouTube, Short, tutorial, vlog o guion clásico"></div>
+      <div class="telefono"><img src="assets/app-telefono.webp?v=2" width="780" height="1328" loading="lazy" decoding="async" alt="Guion de YouTube en el teléfono, con el gancho, una toma de B-roll y botones para parte, a cámara, voz en off, B-roll y texto"></div>
+    </div>
+  </section>
+
   <section class="pega" id="pega" data-capitulo="Pega">
     <div class="texto">
       <h2>Pega lo que ya tienes y cae en su lugar.</h2>
-      <p>¿Tu guion viene de un chat de IA o de tus notas? Pégalo entero. Guionero reconoce escenas, personajes, diálogos y acciones, y le da a cada línea su formato.</p>
+      <p>¿Lo trabajaste con una IA o lo tienes regado en tus notas? Pégalo entero. Guionero reconoce el gancho, lo que dices, la voz en off y el B-roll, y le da a cada cosa su sitio.</p>
       <button type="button" class="boton boton-violeta" id="pegarBtn" aria-controls="papel">Ver cómo lo pegaste</button>
     </div>
     <div class="papel" id="papel" data-sin-contar>
-      <p class="p-escena"><i>**</i>INT. COCINA - NOCHE<i>**</i></p>
-      <p class="p-accion">La licuadora explota.</p>
-      <p class="p-personaje"><i>**</i>VALE<i>**</i></p>
-      <p class="p-paren">(seria)</p>
-      <p class="p-dialogo">Y por eso, amigos, se le pone la tapa.</p>
-      <p class="p-accion">Zoom a la pared llena de batido.</p>
-      <p class="p-trans"><i>**</i>CORTE A:<i>**</i></p>
+      <p class="p-parte"><i>**</i>Gancho<i>**</i></p>
+      <p class="p-crudo"><i>En cámara:</i></p>
+      <p class="p-dice">Esta licuadora me odia.</p>
+      <p class="p-ve">B-roll: la tapa sale volando</p>
+      <p class="p-voz">Voz en off<i>:</i></p>
+      <p class="p-dice">Y por eso, amigos, se le pone la tapa.</p>
+      <p class="p-ve">Texto en pantalla: 3 horas limpiando</p>
     </div>
+  </section>
+
+  <section class="mas" id="mas" data-capitulo="Más allá">
+    <h2>Escribir es solo el principio.</h2>
+    <p>Muchas apps te dan una hoja y ahí te dejan. De Guionero sales listo para grabar.</p>
   </section>
 
   <section class="dibuja" id="dibuja" data-capitulo="Dibuja">
     <div class="texto">
-      <h2>Dibuja la toma antes de grabarla.</h2>
-      <p>Paint es una hoja sin bordes con tinta, acuarela, carboncillo, aerosol y más pinceles. Haz ahí tu storyboard y mándalo a Node, donde conectas dibujos y fotos con las páginas del guion.</p>
+      <h2>Dibuja lo que nadie más ve todavía.</h2>
+      <p>Tienes la toma en la cabeza y no sabes explicarla. Dibújala. Paint es una hoja sin bordes con tinta, acuarela, carboncillo y más pinceles, y desde ahí mandas tus dibujos a Node para unirlos con el guion.</p>
     </div>
     <img src="assets/paint.webp" width="1600" height="1265" loading="lazy" decoding="async" alt="Paint en Guionero con un storyboard de cuatro viñetas dibujado con tinta y acuarela, y la bandeja de pinceles abajo">
   </section>
 
   <section class="graba" id="graba" data-capitulo="Graba">
-    <div class="telefono"><img src="assets/teleprompter.webp" width="780" height="1328" loading="lazy" decoding="async" alt="Teleprompter de Guionero en un teléfono, con el diálogo en letra grande y los controles de velocidad, tamaño y espejo"></div>
+    <div class="telefono"><img src="assets/teleprompter.webp?v=2" width="780" height="1328" loading="lazy" decoding="async" alt="Teleprompter de Guionero en un teléfono, con el diálogo en letra grande y los controles de velocidad, tamaño y espejo"></div>
     <div class="texto">
-      <h2>Graba mirando a la cámara.</h2>
-      <p>El teleprompter pasa en grande lo que vas a decir y deja fuera las acciones. Tú eliges la velocidad y el tamaño de la letra, y lo volteas en espejo si usas un cristal.</p>
-      <p class="nota">Se activa una sola vez, en Configuración.</p>
+      <h2>Que no se te olvide lo mejor.</h2>
+      <p>Esa frase que te salió perfecta a las dos de la mañana no se pierde cuando se prende la cámara. El teleprompter te la pasa en grande, a tu ritmo, y se salta lo que no se dice. Va incluido en el mismo guion, sin otra app ni otra cuenta.</p>
     </div>
   </section>
 
   <section class="edita" id="edita" data-capitulo="Edita">
     <div class="texto">
-      <h2>Que quien edita sepa qué hacer.</h2>
-      <p>Cada zoom, corte y efecto que escribiste sale en una lista, en orden y con la frase que viene después. Se marca lo que ya está hecho y se descarga para mandarla.</p>
+      <h2>Tu editor no tiene que adivinar.</h2>
+      <p>Adiós a los audios de seis minutos explicando dónde va cada corte. Los B-roll, textos y efectos que escribiste salen en una lista, en orden y con la frase que viene después. Si editas tú, la vas marcando.</p>
     </div>
-    <div class="telefono"><img src="assets/lista-edicion.webp" width="780" height="1390" loading="lazy" decoding="async" alt="Lista de grabación y edición con las acciones del guion por escena y la primera marcada como hecha"></div>
+    <div class="telefono"><img src="assets/lista-edicion.webp?v=2" width="780" height="1243" loading="lazy" decoding="async" alt="Lista de grabación y edición con las acciones del guion por escena y la primera marcada como hecha"></div>
   </section>
 
   <section class="entrega" id="entrega" data-capitulo="Entrega">
-    <img src="assets/hoja-pdf.webp" width="1000" height="1294" loading="lazy" decoding="async" alt="Página de un guion exportado a PDF, en hoja blanca con letra de máquina, márgenes de guion y número de página">
+    <img src="assets/hoja-pdf.webp?v=2" width="1000" height="1294" loading="lazy" decoding="async" alt="Página de un guion exportado a PDF, en hoja blanca con letra de máquina, márgenes de guion y número de página">
     <div class="texto">
-      <h2>Lo que cuentas es tuyo. De que se vea profesional se encarga Guionero.</h2>
-      <p>El PDF sale en hoja blanca, con los márgenes, la letra y la numeración de un guion de cine. Sin marca de agua.</p>
-      <p>¿Escribes cuentos, cortos o una novela? También exporta a EPUB, el formato de los libros digitales.</p>
-    </div>
+      <h2>Que te tomen en serio.</h2>
+      <p>Aunque grabes con un celular y una lámpara. El PDF sale limpio, con la letra y los márgenes de un guion de verdad y sin marca de agua, para mandarlo a una marca, a tu equipo o a quien no creía en esto.</p>
+      <p>Lo que cuentas es tuyo. De que se vea bien se encarga Guionero.</p>
+          </div>
   </section>
 
   <section class="sigue" id="sigue" data-capitulo="Sigue">
     <div class="texto">
-      <h2>Empieza en el teléfono, termina en la computadora.</h2>
-      <p>Tus guiones están en tu cuenta y aparecen donde entres. Lo que escribes en un dispositivo se ve en el otro en segundos. Si se corta el internet mientras escribes, sigue: los cambios se suben cuando vuelve.</p>
+      <h2>Las ideas no llegan cuando estás en el escritorio.</h2>
+      <p>Anótala en el teléfono y sigue en la computadora. Tus guiones están en tu cuenta y lo que escribes en un lado aparece en el otro en segundos. Si se va el internet mientras escribes, sigue: se sube cuando vuelve.</p>
     </div>
     <div class="pareja">
-      <img class="compu" src="assets/app-computadora.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Guionero en la computadora: el guion en el centro y las escenas a la izquierda">
+      <img class="compu" src="assets/app-computadora.webp?v=2" width="1600" height="1000" loading="lazy" decoding="async" alt="Guionero en la computadora: el guion de un video en el centro y sus partes a la izquierda, cada una con su duración">
       <div class="telefono"><img src="assets/app-telefono.webp" width="780" height="1328" loading="lazy" decoding="async" alt="El mismo guion abierto en un teléfono"></div>
     </div>
+  </section>
+
+  <section class="gratis" id="gratis" data-capitulo="Gratis">
+    <h2>Gratis. También cuando ya le agarraste cariño.</h2>
+    <p>Casi nadie gana dinero con sus primeros videos. Por eso aquí nadie te va a cortar el guion a la mitad para pedirte la tarjeta.</p>
+    <ul>
+      <li>Sin plan de pago ni período de prueba</li>
+      <li>Todos los guiones que quieras</li>
+      <li>Sin anuncios</li>
+      <li>Sin marca de agua</li>
+    </ul>
   </section>
 
   <section class="dudas" id="dudas" data-capitulo="Dudas">
     <h2>Preguntas</h2>
     <div class="lista-dudas">
       <details open><summary>¿De verdad es gratis?</summary><p>Sí. No hay plan de pago, no hay período de prueba y no pide tarjeta. Todas las herramientas de esta página están incluidas.</p></details>
-      <details><summary>¿Tengo que saber escribir guiones?</summary><p>No. Tú dices si una línea es escena, personaje, diálogo o acción, y Guionero le da el formato. Después del nombre de un personaje, por ejemplo, ya te espera su diálogo.</p></details>
-      <details><summary>¿Es solo para YouTube?</summary><p>No. Está pensado primero para YouTubers, pero también sirve para cortos, pódcast, obras, cuentos y novelas.</p></details>
+      <details><summary>¿Tengo que saber escribir guiones?</summary><p>No. Escribes lo que vas a decir y sigues. Cuando algo no se dice, como un B-roll o un texto en pantalla, lo eliges con un botón y Guionero le da su lugar.</p></details>
+      <details><summary>¿Es solo para YouTube?</summary><p>No. Está pensado primero para YouTubers, y también tiene un guion clásico para cortos, sketches y cine. Si escribes cuentos o novelas, exporta a EPUB.</p></details>
+      <details><summary>¿Una IA va a escribir por mí?</summary><p>No. Las palabras las pones tú. Si ya trabajaste algo con una IA, lo pegas y Guionero lo ordena.</p></details>
       <details><summary>¿Necesito una cuenta?</summary><p>Sí, una cuenta de Google. Con ella se guardan tus guiones y se abren en tus otros dispositivos. Entras una vez y la sesión sigue abierta hasta que la cierres.</p></details>
       <details><summary>¿Hay que instalar algo?</summary><p>No. Se abre en el navegador de tu iPhone, Android, tablet o computadora.</p></details>
       <details><summary>¿Quién puede ver mis guiones?</summary><p>Los demás usuarios no: cada cuenta abre solo los suyos. En <a href="privacidad.html">Privacidad</a> se explica qué se guarda y dónde.</p></details>
@@ -147,7 +186,7 @@
   </section>
 
   <section class="empieza" id="empieza" data-capitulo="Empieza">
-    <h2>Tu próximo video empieza con una línea.</h2>
+    <h2>Alguien está esperando ese video que no has hecho.</h2>
     <a class="boton boton-claro boton-grande" href="https://emmanuel12334.github.io/Guionero-App/">Empezar a escribir</a>
   </section>
 </main>
@@ -171,6 +210,6 @@
   </div>
 </div>
 
-<script src="pagina.js?v=20261229a" defer></script>
+<script src="pagina.js?v=20261229b" defer></script>
 </body>
 </html>

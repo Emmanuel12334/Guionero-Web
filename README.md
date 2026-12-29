@@ -13,7 +13,7 @@ Es un sitio estático: no hay que compilar nada. GitHub Pages publica la rama `m
 
 ## Qué tiene de especial
 
-- **La hoja de la portada se puede usar:** lo que escribes sale en el teleprompter y cambia la duración, con el mismo ritmo que la aplicación (150 palabras por minuto). «Copiar y seguir en Guionero» copia el texto con formato de guion para pegarlo en la aplicación.
+- **La hoja de la portada se puede usar:** lo que escribes sale en el teleprompter y cambia la duración, con el mismo ritmo que la aplicación (150 palabras por minuto). «Copiar y seguir en Guionero» copia el texto como el gancho de un guion de YouTube para pegarlo en la aplicación.
 - **La página se reproduce como un video:** la barra de abajo tiene un capítulo por sección (`data-capitulo`), el tiempo que dura leída en voz alta y un botón que la va pasando sola.
 
 ## Al cambiar algo

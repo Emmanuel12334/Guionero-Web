@@ -55,7 +55,7 @@
 
   $('copiarBtn').addEventListener('click', async () => {
     const aviso = $('copiarAviso');
-    const guion = 'INT. TU CUARTO - NOCHE\n\nTÚ\n' + leer().replace(/\n/g, ' ') + '\n';
+    const guion = 'GANCHO\nA CÁMARA: ' + (leer().replace(/\n/g, ' ') || '…') + '\n\nLLAMADA A LA ACCIÓN\n';
     let copiado = false;
     try { await navigator.clipboard.writeText(guion); copiado = true; } catch (_) {}
     aviso.textContent = copiado ? 'Copiado. Abre Guionero y pégalo en la hoja: ' : 'Tu navegador no dejó copiar. Selecciona el diálogo, cópialo y pégalo en Guionero: ';
@@ -86,6 +86,12 @@
       setTimeout(() => { if (!tocado) formato(false); }, 1300);
     }, { threshold: .75 });
     mira.observe(papel);
+  }
+
+  /* ---------- ¿te suena?: la respuesta se marca al llegar a ella ---------- */
+  if ('IntersectionObserver' in window && !quieto.matches) {
+    const marca = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('marcado'); marca.unobserve(e.target); } }), { rootMargin: '0px 0px -22% 0px', threshold: .4 });
+    document.querySelectorAll('.alivio').forEach(p => { p.classList.add('por-marcar'); marca.observe(p); });
   }
 
   /* ---------- la página como video: capítulos, tiempo y reproducir ---------- */
