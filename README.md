@@ -1,14 +1,22 @@
-# Guionero — Página oficial
+# Página web de Guionero
 
-Sitio estático de presentación de Guionero, preparado para GitHub Pages. La portada destaca la marca “Guionero” en blanco y violeta, con los lemas en una escala más pequeña debajo.
+Página de presentación de [Guionero](https://emmanuel12334.github.io/Guionero-App/), el editor de guiones gratis para YouTubers y escritores. Se publica en <https://emmanuel12334.github.io/Guionero-Web/>.
 
-## Contenido
-- `index.html`: web completa. Las tres capturas auténticas de Script, Node y Paint están embebidas en el HTML para que sigan apareciendo incluso si solo se publica este archivo.
-- `assets/guionero-script.jpg`, `assets/guionero-node.jpg`, `assets/guionero-paint.jpg`: capturas fuente usadas en la página.
-- `manifest.webmanifest`, `sw.js`: soporte de instalación web y caché para navegadores compatibles.
+Es un sitio estático: no hay que compilar nada. GitHub Pages publica la rama `main`, carpeta raíz.
 
-## Publicación
-Sube el contenido completo de esta carpeta a la raíz de `Emmanuel12334/Guionero-Web` y activa GitHub Pages desde `Settings → Pages`, rama `main`, carpeta `/(root)`.
+## Archivos
 
-## Nota
-El botón de acceso abre `https://emmanuel12334.github.io/Guionero-App/`. La URL de la aplicación debe estar publicada por separado para que el botón funcione online.
+- `index.html`, `estilos.css`, `pagina.js`: la página.
+- `privacidad.html`: qué guarda Guionero, dónde y quién puede verlo. Hay que actualizarla si la aplicación empieza a guardar otra cosa.
+- `assets/`: capturas reales de la aplicación, icono, imagen para compartir (`compartir.png`) y tipografías (Mona Sans y Courier Prime, con sus licencias).
+- `sw.js`: pide siempre la versión nueva y guarda una copia para cuando no hay conexión.
+
+## Qué tiene de especial
+
+- **La hoja de la portada se puede usar:** lo que escribes sale en el teleprompter y cambia la duración, con el mismo ritmo que la aplicación (150 palabras por minuto). «Copiar y seguir en Guionero» copia el texto con formato de guion para pegarlo en la aplicación.
+- **La página se reproduce como un video:** la barra de abajo tiene un capítulo por sección (`data-capitulo`), el tiempo que dura leída en voz alta y un botón que la va pasando sola.
+
+## Al cambiar algo
+
+- Si cambias `estilos.css` o `pagina.js`, cambia también el número `?v=` en `index.html` y `privacidad.html`.
+- Si la aplicación cambia de aspecto, renueva las capturas de `assets/`.
